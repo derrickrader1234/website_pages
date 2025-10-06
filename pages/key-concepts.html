@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Key Concepts</title>
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Key Concepts</h1>
+        </header>
+        <!-- Navigation menu -->
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../pages/about.html">About Me</a></li>
+                <li><a href="../pages/topic1.html">Understanding Internet Cookies</a></li>
+                <li><a href="../pages/topic2.html">Cookies and Online Privacy</a></li>
+                <li><a href="../pages/references.html">References</a></li>
+            </ul>
+        </nav>
+        <main>
+        <!-- Consent Management Section -->
+        <section>
+            <h2>Consent Management</h2>
+            <ul>
+                <li>Users must give explicit consent before non-essential cookies (e.g., for analytics or ads) are stored.</li>
+                <li>Often implemented via cookie banners or pop-ups in compliance with privacy laws.</li>
+                <li>Important for legal compliance and user trust.</li>
+            </ul>
+        </section>
+        <!-- GDPR / CCPA Compliance Section -->
+        <section>
+            <h2>GDPR / CCPA Compliance</h2>
+            <ul>
+                <li>GDPR (EU) and CCPA (California) regulate data collection, including cookies.</li>
+                <li>Require transparency, consent, and the right for users to access or delete their data.</li>
+                <li>Non-compliance can lead to fines and reputational damage.</li>
+            </ul>
+        </section>
+        <!-- Secure and HttpOnly Flags Section -->
+        <section>
+            <h2>Secure and HttpOnly Flags</h2>
+            <ul>
+                <li><strong>Secure</strong>: Ensures the cookie is only sent over HTTPS.</li>
+                <li><strong>HttpOnly</strong>: Prevents access to the cookie via JavaScript (helps prevent XSS attacks).</li>
+                <li>Essential for improving the security of cookies.</li>
+            </ul>
+        </section>
+        <!-- Local Storage vs. Cookies Section -->
+        <section>
+            <h2>Local Storage vs. Cookies</h2>
+            <ul>
+                <li><strong>Local Storage</strong>: Stores data in the browser without expiration; not sent with HTTP requests.</li>
+                <li><strong>Cookies</strong>: Sent with every request to the server; has size and expiration limits.</li>
+                <li>Both can be used for tracking, but have different privacy and performance implications.</li>
+            </ul>
+        </section>
+        <!-- Tracking and Fingerprinting Section -->
+        <section>
+            <h2>Tracking and Fingerprinting</h2>
+            <ul>
+                <li>Cookies can be used to track user activity across websites.</li>
+                <li>Combined with browser fingerprinting, this raises privacy concerns.</li>
+                <li>Web developers must avoid invasive tracking practices and follow ethical guidelines.</li>
+            </ul>
+        </section>
+        </main>
+        <!-- Footer with course site link -->
+        <footer>
+            <p>This site is part of a class project. <a href="https://ksuweb.github.io/IT3203/">Course Site</a></p>
+        </footer>
+    </div>
+</body>
+</html>

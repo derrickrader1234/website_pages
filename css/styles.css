@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+
+.container {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+}
+
+p.subheading {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 10px;
+    color: white;
+}
+
+header {
+    background-color: #6C7FA0;
+    color: white;
+    padding: 3rem;
+    text-align: center;
+}
+
+nav {
+    background-color: #333;
+}
+
+nav ul {
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    margin: 0 3rem;
+    padding: 0.5rem 1rem;
+    display: block;
+}
+
+nav ul li a:hover {
+    background-color: #575757;
+    border-radius: 5px;
+}
+
+
+main {
+    padding: 2rem;
+}
+
+section {
+    margin-bottom: 2rem;
+    padding: 2em 1rem;
+}
+
+section h2 {
+    margin-bottom: 1rem;
+    color: #6C7FA0;
+    font-size: 1.5rem;
+    border-bottom: 2px solid #6C7FA0;
+}
+
+section * {
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #333;
+    color: white;
+}
+
+#terms ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+#terms li {
+    margin-bottom: 5px;
+}
+#terms .term {
+    font-weight: bold;
+    color: #6C7FA0;
+    margin-right: 5px;
+
+}
+#terms .definition {
+    color: black;
+    font-style: italic;
+    font-size: 0.95rem;
+    font-weight: normal;
+}
+
+table {
+    width: 100%;
+    margin-bottom: 20px;
+    border-spacing: 0;
+    border-collapse: collapse;
+    border: 1px solid #ddd;
+}
+tr {
+    border: 1px solid #ddd;
+}
+thead {
+    background-color: #f2f2f2;
+    border: 1px solid #ddd;
+    border-bottom: 2px solid #6C7FA0;
+}
+th {
+    border: 1px solid #ddd;
+}
+table tr td {
+    padding: 8px;
+    vertical-align: top;
+    border: 1px solid #ddd;
+}
+footer a {
+    color: #ACEFE0;
+    text-decoration: none;
+}
