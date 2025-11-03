@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <!-- Main stylesheet linked above -->
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Quiz / Test Your Knowledge</h1>
+            <!-- Page header -->
+        </header>
+        <nav>
+            <!-- Navigation menu -->
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../pages/about.html">About Me</a></li>
+                <li><a href="../pages/topic1.html">Understanding Internet Cookies</a></li>
+                <li><a href="../pages/topic2.html">Cookies and Online Privacy</a></li>
+                <li><a href="../pages/key-concepts.html">Key Concepts</a></li>
+                <li><a href="../pages/tips.html">Practical Tips for Users</a></li>
+                <li><a href="../pages/tracking.html">Types of Tracking Beyond Cookies</a></li>
+                <li><a href="../pages/references.html">References</a></li>
+            </ul>
+        </nav>
+        <main>
+            <section>
+                <form>
+                    <div class="question">
+                        <h2>Question 1 - Multiple Choice</h2>
+                        <p>Which of the following is a <strong>third-party cookie</strong>?</p>
+                            <ul>
+                                <li> <input type="radio" id="1A" value="A" name="Q1"> A) A cookie set by the website you are visiting to remember your language preference</li>
+                                <li> <input type="radio" id="1B" value="B" name="Q1"> B) A temporary cookie that disappears when you close your browser</li>
+                                <li> <input type="radio" id="1C" value="C" name="Q1"> C) A cookie set by an advertising network to track your browsing across multiple sites</li>
+                                <li> <input type="radio" id="1D" value="D" name="Q1"> D) A cookie that stores your shopping cart contents for the session</li>
+                            </ul>
+                        <div class="answer">
+                            <p id="Q1R"></p>
+                        </div>
+                    </div>
+                    <br>
+                    <div class="question">
+                        <h2>Question 2 - Multiple Choice</h2>
+                        <p>Which cookie attribute ensures that the cookie is only transmitted over secure HTTPS connections?</p>
+                        <ul>
+                            <li> <input type="radio" id="2A" value="A" name="Q2"> A) HttpOnly</li>
+                            <li> <input type="radio" id="2B" value="B" name="Q2"> B) Secure</li>
+                            <li> <input type="radio" id="2C" value="C" name="Q2"> C) Session</li>
+                            <li> <input type="radio" id="2D" value="D" name="Q2"> D) Persistent</li>
+                        </ul>
+                        <div class="answer">
+                            <p id="Q2R"></p>
+                        </div>
+                    </div>
+                    <br>
+                    <div class="question">
+
+                        <h2>Question 3 - Multiple Choice</h2>
+                        <p>Which of the following is <strong>required under GDPR for non-essential cookies</strong>?</p>
+                            <ul>
+                                <li> <input type="radio" id="3A" value="A" name="Q3"> A) Automatically storing cookies without notification</li>
+                                <li> <input type="radio" id="3B" value="B" name="Q3"> B) Informing users and obtaining explicit consent</li>
+                                <li> <input type="radio" id="3C" value="C" name="Q3"> C) Only storing cookies for first-party analytics</li>
+                                <li> <input type="radio" id="3D" value="D" name="Q3"> D) Sharing data with third-party advertisers</li>
+                            </ul>
+                        <div class="answer">
+                            <p id="Q3R"></p>
+                        </div>
+                    </div>
+                    <br>
+                    <div class="question">
+                        <h2>Question 4 - Fill in the Blank</h2>
+                        <p>Users can protect their online privacy by regularly clearing their <input type="text" name="Q4" id="Q4"> to prevent tracking.</p>
+                        <div class="answer">
+                            <p id="Q4R"></p>
+                        </div>
+                    </div>
+                    <br>
+                    <div class="question">
+                        <h2>Question 5 - Choose All That Apply</h2>
+                        <p>Which of the following practices help <strong>improve cookie security</strong>?</p>
+                        <ul>
+                            <li><input type="checkbox" id="5A" name="Q5"> A)  Setting the Secure flag on cookies</li>
+                            <li><input type="checkbox" id="5B" name="Q5"> B)  Using HttpOnly flag</li>
+                            <li><input type="checkbox" id="5C" name="Q5"> C)  Storing all data in local storage instead of cookies</li>
+                            <li><input type="checkbox" id="5D" name="Q5"> D)  Implementing consent management for non-essential cookies</li>
+                        </ul>
+                        <div class="answer">
+                            <p id="Q5R"></p>
+                        </div>
+                    </div>
+                    <div id="score">
+                    </div>
+                    <div class="buttons">
+                        <button type="button" id="checkBtn">Check Answers</button>
+                        <button type="button" id="resetBtn">Reset Quiz</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <!-- Footer with course site link -->
+            <p>This site is part of a class project. <a href="https://ksuweb.github.io/IT3203/">Course Site</a></p>
+        </footer>
+    </div>
+    <script src="../js/quiz.js"></script>
+</body>
+</html>
