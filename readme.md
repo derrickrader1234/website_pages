@@ -1,4 +1,4 @@
-# Intro To Web Development  IT3203
+# Intro To Web Development  W02
 
 ## Website 
 
@@ -15,3 +15,4 @@ The site is deployed at: https://derrickrader1234.github.io/website_pages/
 
 
 Course Site: https://ksuweb.github.io/IT3203/
+
